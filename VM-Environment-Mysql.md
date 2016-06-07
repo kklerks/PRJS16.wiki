@@ -1,7 +1,4 @@
-# Overview - WIP
-This page will cover the various services that have been configured on the **Ubuntu** VM. Much of the content here is written with Linux/Unix based distributions (in particular Ubuntu) in mind thus the setup instructions may not be fully applicable for other systems.
-
-## Mysql Databases
+# Mysql Databases
 
 There are two instances of mysql-server running in parallel on the VM. The reasoning for having a dual instance on the same machine is to allow for a backup/restore methodology in the case a database goes down. The methodology in short is to have each write to a database occur to both instances and each read will be based on pairing a particular database with one of our applications (web or android). In the case of one mysql instance being unreachable by an application, it will fall back to the other. With this mirroring it will allow for us to avoid potential down time and easier restoration of data.
 
