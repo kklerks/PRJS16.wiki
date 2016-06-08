@@ -77,7 +77,7 @@ Reporting MySQL servers
 MySQL from group: mysqld1 is running
 MySQL from group: mysqld2 is running
 
-$ mysqld_multi stop 7,0
+$ mysqld_multi stop 1,2
 
 $ mysqld_multi report
 Reporting MySQL servers
